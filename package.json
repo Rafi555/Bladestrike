@@ -1,0 +1,22 @@
+{
+  "name": "bladestrike-tactical-arena",
+  "version": "1.0.0",
+  "description": "A lightweight, cross-platform 3v3 tactical arena game combining Medieval combat, Firearms, and Cavalry battles",
+  "main": "bladestrike_tactical_arena.html",
+  "scripts": {
+    "dev": "echo 'Open bladestrike_tactical_arena.html in your browser'",
+    "build": "echo 'Build complete - static HTML project'"
+  },
+  "keywords": [
+    "game",
+    "3d",
+    "threejs",
+    "arena",
+    "tactical"
+  ],
+  "author": "SYED SAKIB AHMED",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
